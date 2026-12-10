@@ -17,6 +17,7 @@ const S = {
   me: null,
   view: 'overview',
   params: {},
+  cache: {},
   menuOpen: false,
 };
 
